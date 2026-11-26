@@ -293,6 +293,17 @@
       ],
       "releases": [
         {
+          "version": "1.3.1",
+          "date": "2026-11-26",
+          "tag": "folio-v1.3.1",
+          "file": "Folio-v1.3.1.apk",
+          "size": 4550168,
+          "notes": [
+            "Fill & sign: picking your second (or third) saved signature now signs with that one, not always the first.",
+            "Fill & sign: the area around the page is now black, so the page stands out."
+          ]
+        },
+        {
           "version": "1.3.0",
           "date": "2026-10-27",
           "tag": "folio-v1.3.0",
