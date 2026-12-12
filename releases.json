@@ -558,6 +558,16 @@
       ],
       "releases": [
         {
+          "version": "1.5.2",
+          "date": "2026-12-12",
+          "tag": "ruqya-v1.5.2",
+          "file": "RuqyaShariyya-v1.5.2.apk",
+          "size": 3809302,
+          "notes": [
+            "Deen list now includes Swawm ya Ramadhan and Jifunze Quran"
+          ]
+        },
+        {
           "version": "1.5.1",
           "date": "2026-11-01",
           "tag": "ruqya-v1.5.1",
