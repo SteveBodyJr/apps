@@ -622,6 +622,16 @@
       ],
       "releases": [
         {
+          "version": "1.2.1",
+          "date": "2026-12-12",
+          "tag": "jifunze-v1.2.1",
+          "file": "JifunzeQuran-v1.2.1.apk",
+          "size": 4545935,
+          "notes": [
+            "About page: Swawm ya Ramadhan added to the Deen apps"
+          ]
+        },
+        {
           "version": "1.2.0",
           "date": "2026-11-01",
           "tag": "jifunze-v1.2.0",
