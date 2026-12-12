@@ -448,6 +448,43 @@
       ]
     },
     {
+      "id": "swawm",
+      "name": "Swawm ya Ramadhan",
+      "group": "deen",
+      "icon": "icons/swawm.svg",
+      "color": "#003223",
+      "tagline": "An offline Ramadan companion: iftar and suhoor countdown, prayer times, fasting and taraweeh tracker with days to make up, Quran khatm plan, authentic duas, Zakat al-Fitr, the last ten nights, and reminders. Where scholars differ, you choose, starting from the view of most scholars.",
+      "taglineSw": "Mwenzi wa Ramadhani bila intaneti: muda wa futari na daku, nyakati za swala, rekodi ya swaumu na tarawehe pamoja na siku za kulipa, mpango wa kuhitimisha Quran, dua sahihi, zaka ya fitri, kumi la mwisho na vikumbusho. Pale wanachuoni walipotofautiana, unachagua, kuanzia rai ya wengi.",
+      "package": "com.digitalbeavertz.swawm",
+      "minAndroid": "8.0",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "url": "https://stevebodyjr.github.io/apps/swawm/privacy.html"
+        },
+        {
+          "label": "Deen",
+          "url": "https://stevebodyjr.github.io/apps/deen/"
+        }
+      ],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-12",
+          "tag": "swawm-v1.1.0",
+          "file": "SwawmRamadhan-v1.1.0.apk",
+          "size": 1868279,
+          "notes": [
+            "First release: iftar and suhoor countdown, prayer times, fasting tracker with days to make up, Quran khatm plan, authentic duas, Zakat al-Fitr, last ten nights, widget.",
+            "Scholars' views: where scholars differ you choose; every choice starts on the view of most scholars. Suhoor lasts until Fajr.",
+            "Taraweeh tracker, night by night, at the mosque or at home.",
+            "Reminders: a suhoor alarm that rings until you stop it, iftar with the dua and an \"I fasted\" button, taraweeh, Quran target, moon sighting, Zakat al-Fitr.",
+            "Works offline, in Kiswahili and English, no ads."
+          ]
+        }
+      ]
+    },
+    {
       "id": "bukhari",
       "name": "Sahih Al Bukhari",
       "group": "deen",
