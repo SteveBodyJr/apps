@@ -506,6 +506,16 @@
       ],
       "releases": [
         {
+          "version": "1.1.2",
+          "date": "2026-12-12",
+          "tag": "bukhari-v1.1.2",
+          "file": "SahihAlBukhari-v1.1.2.apk",
+          "size": 5762609,
+          "notes": [
+            "Deen list now includes Swawm ya Ramadhan and Jifunze Quran"
+          ]
+        },
+        {
           "version": "1.1.1",
           "date": "2026-11-01",
           "tag": "bukhari-v1.1.1",
