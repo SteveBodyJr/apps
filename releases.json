@@ -469,6 +469,18 @@
       ],
       "releases": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-14",
+          "tag": "swawm-v1.3.0",
+          "file": "SwawmRamadhan-v1.3.0.apk",
+          "size": 1942479,
+          "notes": [
+            "Eid al-Fitr: the sunnah of Eid with sources, the takbir, and a six-of-Shawwal tracker",
+            "14 more authentic duas: waking, sleeping, morning, evening, after the adhan, after eating, istighfar and more",
+            "Duas split into Ramadan and Every day"
+          ]
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-14",
           "tag": "swawm-v1.2.0",
