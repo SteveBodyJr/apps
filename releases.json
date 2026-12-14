@@ -469,6 +469,19 @@
       ],
       "releases": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-14",
+          "tag": "swawm-v1.2.0",
+          "file": "SwawmRamadhan-v1.2.0.apk",
+          "size": 1921223,
+          "notes": [
+            "Qibla compass: works offline, turns you towards Makkah",
+            "Fidya and kaffarah: who pays, how much, scholars' views",
+            "Backup and restore your whole record to one file",
+            "My Ramadan: your month in numbers, share it as a picture"
+          ]
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-12",
           "tag": "swawm-v1.1.0",
