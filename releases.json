@@ -469,6 +469,18 @@
       ],
       "releases": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-15",
+          "tag": "swawm-v1.4.0",
+          "file": "SwawmRamadhan-v1.4.0.apk",
+          "size": 2044285,
+          "notes": [
+            "Dhikr counter that looks and presses like a real one, with vibration you can turn off",
+            "After prayer it moves by itself: Subhanallah 33, Alhamdulillah 33, Allahu Akbar 33, then the tahlil",
+            "Dhikr before sleep, tahlil, istighfar, salawat and more with their sources, plus a free count with today's and all-time totals"
+          ]
+        },
+        {
           "version": "1.3.0",
           "date": "2026-12-14",
           "tag": "swawm-v1.3.0",
