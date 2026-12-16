@@ -640,6 +640,19 @@
       ],
       "releases": [
         {
+          "version": "1.6.0",
+          "date": "2026-12-16",
+          "tag": "ruqya-v1.6.0",
+          "file": "RuqyaShariyya-v1.6.0.apk",
+          "size": 3714907,
+          "notes": [
+            "A fresh new design in green and white, with new icons and a clearer font",
+            "Home: a countdown to your next adhkar, the three daily times, and cards you swipe",
+            "A name of Allah for each day on Home",
+            "The widget matches the new look"
+          ]
+        },
+        {
           "version": "1.5.3",
           "date": "2026-12-16",
           "tag": "ruqya-v1.5.3",
