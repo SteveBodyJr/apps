@@ -730,6 +730,18 @@
       ],
       "releases": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-16",
+          "tag": "jifunze-v1.3.0",
+          "file": "JifunzeQuran-v1.3.0.apk",
+          "size": 4550184,
+          "notes": [
+            "A fresh new design in blue and white, with new icons and a clearer font",
+            "Home: your next lesson at the top, search right below it, and cards you swipe",
+            "Tidier lessons, quiz and letter-tracing pages"
+          ]
+        },
+        {
           "version": "1.2.2",
           "date": "2026-12-16",
           "tag": "jifunze-v1.2.2",
