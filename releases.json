@@ -451,7 +451,7 @@
       "id": "swawm",
       "name": "Swawm ya Ramadhan",
       "group": "deen",
-      "icon": "icons/swawm.svg",
+      "icon": "icons/swawm.webp",
       "color": "#003223",
       "tagline": "An offline Ramadan companion: iftar and suhoor countdown, prayer times, fasting and taraweeh tracker with days to make up, Quran khatm plan, authentic duas, Zakat al-Fitr, the last ten nights, and reminders. Where scholars differ, you choose, starting from the view of most scholars.",
       "taglineSw": "Mwenzi wa Ramadhani bila intaneti: muda wa futari na daku, nyakati za swala, rekodi ya swaumu na tarawehe pamoja na siku za kulipa, mpango wa kuhitimisha Quran, dua sahihi, zaka ya fitri, kumi la mwisho na vikumbusho. Pale wanachuoni walipotofautiana, unachagua, kuanzia rai ya wengi.",
@@ -468,6 +468,17 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-16",
+          "tag": "swawm-v1.4.1",
+          "file": "SwawmRamadhan-v1.4.1.apk",
+          "size": 2057882,
+          "notes": [
+            "New app icon: a lit brass lantern",
+            "Dhikr counter that looks and presses like a real one, after prayer and before sleep, with sources"
+          ]
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-15",
@@ -525,7 +536,7 @@
       "id": "bukhari",
       "name": "Sahih Al Bukhari",
       "group": "deen",
-      "icon": "icons/bukhari.svg",
+      "icon": "icons/bukhari.webp",
       "color": "#1E9A45",
       "tagline": "Sahih al-Bukhari hadiths in Kiswahili with their meaning and lessons, and the whole of Sahih al-Bukhari in Arabic, checked word for word against sunnah.com. Offline, no ads.",
       "taglineSw": "Hadithi za Sahih al-Bukhari kwa Kiswahili, pamoja na maana na mafunzo yake, na Sahih al-Bukhari yote kwa Kiarabu iliyohakikiwa neno kwa neno. Haihitaji intaneti, bila matangazo.",
@@ -542,6 +553,17 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.1.3",
+          "date": "2026-12-16",
+          "tag": "bukhari-v1.1.3",
+          "file": "SahihAlBukhari-v1.1.3.apk",
+          "size": 5795674,
+          "notes": [
+            "New app icon: a leather-bound book with gold tooling",
+            "New icons in the Deen list"
+          ]
+        },
         {
           "version": "1.1.2",
           "date": "2026-12-12",
@@ -583,7 +605,7 @@
       "id": "ruqya",
       "name": "Ruqya Shariyya",
       "group": "deen",
-      "icon": "icons/ruqya.svg",
+      "icon": "icons/ruqya.webp",
       "color": "#1E9A45",
       "tagline": "Self-ruqya from the Qur'an and authentic Sunnah: guided sessions for the evil eye and envy, morning and evening adhkar with their virtues, the 99 names of Allah, and Mishary Alafasy's recitation. English and Kiswahili.",
       "taglineSw": "Ruqya ya kisheria kutoka Qur'ani na Sunna sahihi: kujitibu, kijicho na husda, adhkar za asubuhi na jioni pamoja na fadhila zake, majina 99 ya Allah, na kisomo cha Mishary Alafasy. Kiswahili na Kiingereza.",
@@ -604,6 +626,17 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.5.3",
+          "date": "2026-12-16",
+          "tag": "ruqya-v1.5.3",
+          "file": "RuqyaShariyya-v1.5.3.apk",
+          "size": 3845819,
+          "notes": [
+            "New app icon: an open Mushaf on a wooden stand",
+            "New icons in the Deen list"
+          ]
+        },
         {
           "version": "1.5.2",
           "date": "2026-12-12",
@@ -641,7 +674,7 @@
       "id": "jifunze",
       "name": "Jifunze Quran",
       "group": "deen",
-      "icon": "icons/jifunze.svg",
+      "icon": "icons/jifunze.webp",
       "color": "#1689DA",
       "tagline": "Learn to read the Qur'an with the Qaida Nuraniyya in Kiswahili: 17 lessons from letters to full ayat, Sheikh al-Husary reading the words and ayat, and Juz 'Amma where you tap any word to hear it. Teachers can record every letter for their students.",
       "taglineSw": "Jifunze kusoma Quran kwa Qaida Nuraniyya kwa Kiswahili: masomo 17 kutoka herufi hadi aya kamili, Sheikh al-Husary akisoma maneno na aya, na Juzuu Amma ambapo unagusa neno lolote ukasikia likisomwa. Walimu wanaweza kurekodi kila herufi kwa ajili ya wanafunzi wao.",
@@ -658,6 +691,16 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-16",
+          "tag": "jifunze-v1.2.2",
+          "file": "JifunzeQuran-v1.2.2.apk",
+          "size": 4562804,
+          "notes": [
+            "New app icon: a wooden writing board with the first letters and a reed pen"
+          ]
+        },
         {
           "version": "1.2.1",
           "date": "2026-12-12",

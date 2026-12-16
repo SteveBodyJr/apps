@@ -1,7 +1,7 @@
 // Offline support for Digital Beaver Apps.
 // The page and icons come from the cache first; releases.json from the network first,
 // so a new version shows up as soon as you're online. APK downloads are never cached.
-const CACHE = "dba-v11";
+const CACHE = "dba-v12";
 const SHELL = [
   "./",
   "index.html",
@@ -16,11 +16,12 @@ const SHELL = [
   "icons/folio.svg",
   "icons/passwordvault.svg",
   "icons/mylibrary.svg",
-  "icons/bukhari.svg",
-  "icons/ruqya.svg",
+  "icons/bukhari.webp",
+  "icons/ruqya.webp",
+  "icons/swawm.webp",
   "deen/",
   "deen/index.html",
-  "icons/jifunze.svg",
+  "icons/jifunze.webp",
   "icons/dukapos.svg",
   "dukapos/",
   "dukapos/index.html",
