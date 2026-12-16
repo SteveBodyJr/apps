@@ -469,6 +469,19 @@
       ],
       "releases": [
         {
+          "version": "1.5.0",
+          "date": "2026-12-16",
+          "tag": "swawm-v1.5.0",
+          "file": "SwawmRamadhan-v1.5.0.apk",
+          "size": 1972298,
+          "notes": [
+            "A fresh new design in green and white, with new icons and a clearer font",
+            "Home: a big countdown, cards you swipe, and quick links to Qibla, dhikr, taraweeh and zakat",
+            "The More page is grouped so things are easier to find",
+            "The widget and the My Ramadan picture match the new look"
+          ]
+        },
+        {
           "version": "1.4.1",
           "date": "2026-12-16",
           "tag": "swawm-v1.4.1",
