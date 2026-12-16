@@ -300,8 +300,14 @@
       .catch(() => { /* offline or rate-limited: no counts */ });
   }
 
-  fetch("releases.json", { cache: "no-cache" })
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  // Weak connections drop requests: try four times (waiting 1, 2, then 4 seconds) before giving up.
+  const load = (tries = 4, wait = 1000) => fetch("releases.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .catch((e) => {
+      if (tries <= 1) throw e;
+      return new Promise((done) => setTimeout(done, wait)).then(() => load(tries - 1, wait * 2));
+    });
+  load()
     .then(render)
     .catch(() => {
       main.innerHTML = '<p class="state">Couldn’t load the releases. Check your connection and try again.</p>';

@@ -178,8 +178,14 @@
     document.getElementById("share").addEventListener("click", () => share(app));
   }
 
-  fetch("../releases.json", { cache: "no-cache" })
-    .then((r) => r.json())
+  // Weak connections drop requests: try four times (waiting 1, 2, then 4 seconds) before giving up.
+  const load = (tries = 4, wait = 1000) => fetch("../releases.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .catch((e) => {
+      if (tries <= 1) throw e;
+      return new Promise((done) => setTimeout(done, wait)).then(() => load(tries - 1, wait * 2));
+    });
+  load()
     .then(render)
     .catch(() => { document.getElementById("main").innerHTML = '<p class="state">Could not load. Try again. · Imeshindwa kupakia.</p>'; });
 
